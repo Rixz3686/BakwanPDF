@@ -1,0 +1,30 @@
+# Build & dependency artifacts
+/target/
+/frontend/node_modules/
+/frontend/dist/
+/frontend/tsconfig.tsbuildinfo
+/src-tauri/gen/
+
+# Credentials, keys, env & secrets
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.keystore
+*secret*
+*credential*
+id_rsa*
+
+# Local editor, agent & OS files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+.claude/
+.gemini/
+.hahahah/
+.agents/
